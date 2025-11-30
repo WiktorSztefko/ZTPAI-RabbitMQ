@@ -6,6 +6,20 @@
     "work": "node worker.js"
   },
   "dependencies": {
-    "amqplib": "^0.10.3"
-  }
+    "amqplib": "^0.10.9"
+  },
+  "description": "Zadanie 1 - Uruchom RabbitMQ w Dockerze - Wejdź do panelu i utwórz durable 'task_queue' - Uzupełnij sender.js i wyślij kilka wiadomości",
+  "main": "sender.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WiktorSztefko/ZTPAI-RabbitMQ.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/WiktorSztefko/ZTPAI-RabbitMQ/issues"
+  },
+  "homepage": "https://github.com/WiktorSztefko/ZTPAI-RabbitMQ#readme"
 }
