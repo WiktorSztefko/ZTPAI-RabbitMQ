@@ -1,0 +1,11 @@
+{
+  "name": "lab11",
+  "version": "1.0.0",
+  "scripts": {
+    "send": "node sender.js",
+    "work": "node worker.js"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.3"
+  }
+}
